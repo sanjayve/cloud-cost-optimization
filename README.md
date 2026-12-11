@@ -94,6 +94,17 @@ Azure credentials and SAS tokens are not included in the
 submission. Fresh credentials are required to access Azure
 Storage. Do not commit credentials to GitHub.
 
+## Live Interactive Dashboard
+
+[Launch Cloud Cost Optimization Dashboard](https://sanjay-cloud-cost-optimization.streamlit.app/)
+
+The dashboard is hosted on Streamlit Community Cloud and
+connected to Microsoft Azure Blob Storage.
+
+Users can explore cloud costs, resource utilization,
+optimization recommendations, estimated savings and
+download analytical results directly from the dashboard.
+
 ## Limitations
 The dataset is synthetic, and the savings are estimated
 using rule-based assumptions rather than actual Azure bills.
