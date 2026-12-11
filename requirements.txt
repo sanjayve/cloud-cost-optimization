@@ -1,8 +1,8 @@
+streamlit
 pandas==2.2.3
-numpy
-matplotlib
-seaborn
+numpy<2
 plotly==5.24.1
-streamlit==1.68.0
 azure-storage-blob
 azure-identity
+matplotlib
+seaborn
